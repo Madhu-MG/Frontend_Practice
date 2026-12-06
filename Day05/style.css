@@ -1,0 +1,99 @@
+/* Reset basic margins */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Space out logo and links */
+  align-items: center; /* Center items vertically */
+  background-color: #1e293b;
+  padding: 1rem 2rem;
+}
+
+/* Logo styling */
+.logo {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Navigation Links Container */
+.nav-links {
+  display: flex; /* Arrange <li> items horizontally */
+  list-style: none; /* Remove bullet points */
+  gap: 1.5rem; /* Space between link items */
+}
+
+/* Individual Link Styling */
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.35s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* Container below Navbar for Sidebar + Main Content */
+.page-body {
+  display: flex;
+  min-height: calc(100vh - 64px); /* Fills remaining viewport height */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  flex-shrink: 0; /* Prevents sidebar from squishing on narrower screens */
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 1.5rem 1rem;
+}
+
+.sidebar-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  margin-bottom: 1rem;
+  padding: 0 0.75rem;
+}
+
+.sidebar-links {
+  display: flex;
+  flex-direction: column; /* Stack links vertically */
+  gap: 0.5rem;
+}
+
+.sidebar-item a {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  color: #e2e8f0;
+  text-decoration: none;
+  border-radius: 6px;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.sidebar-item a:hover {
+  background-color: #1e293b;
+  color: #38bdf8;
+}
+
+/* Main Content Area */
+.content {
+  flex: 1; /* Takes up all remaining horizontal space */
+  padding: 2rem;
+  background-color: #f8fafc;
+}

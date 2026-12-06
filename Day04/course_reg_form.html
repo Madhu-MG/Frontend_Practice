@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+    <style>
+      button {
+        background-color: rgb(79, 135, 220);
+        border: none;
+        border-radius: 3px;
+        padding: 5px 10px;
+      }
+      body {
+        background-color: aliceblue;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Login Form</h2>
+    <form action="https://www.amazon.in/">
+      <label for="username">Name</label> <br />
+      <input
+        name="username"
+        id="username"
+        type="text"
+        placeholder="Eg: Madhu"
+        required
+      />
+      <br />
+      <label for="emailId">Email</label> <br />
+      <input
+        name="emailId"
+        id="emailId"
+        type="email"
+        placeholder="Eg: madhu@gmail.com"
+        required
+      />
+      <br />
+      <label for="password">Password</label> <br />
+      <input name="password" id="password" type="password" required /> <br />
+      <br />
+      <button type="submit">Sign In</button>
+    </form>
+
+    <br />
+
+    <h2>Course Registration Form</h2>
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="First Name">First Name</label></td>
+            <td>
+              <input
+                name="First Name"
+                id="First Name"
+                type="text"
+                required
+                placeholder="Ex: Madhu"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Surname">Surname</label></td>
+            <td>
+              <input
+                name="Surname"
+                id="Surname"
+                type="text"
+                placeholder="Ex: MG"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="phno">Mobile Number</label></td>
+            <td>
+              <input
+                name="phno"
+                id="phno"
+                type="tel"
+                required
+                placeholder="Ex: 9988776608"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="emailId">Email</label></td>
+            <td>
+              <input
+                name="emailId"
+                id="emailId"
+                type="email"
+                required
+                placeholder="Ex: madhu@gmail.com"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Password">Password</label></td>
+            <td>
+              <input
+                name="Password"
+                id="Password"
+                type="password"
+                required
+                placeholder="Min 6 characters"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Confirm Password">Confirm Password</label></td>
+            <td>
+              <input
+                name="Confirm Password"
+                id="Confirm Password"
+                type="password"
+                required
+                placeholder="Re-enter password"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">Date of Birth</label></td>
+            <td><input name="dob" id="dob" type="date" required /></td>
+          </tr>
+          <tr>
+            <td><label for="Age">Age</label></td>
+            <td>
+              <input name="Age" id="Age" type="number" min="18" max="25" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>
+              <input name="gender" value="Male" type="radio" />Male
+              <input name="gender" value="Female" type="radio" />Female
+              <input name="gender" value="Others" type="radio" />Others
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Country">Select Country </label></td>
+            <td>
+              <select name="Country" id="Country" required>
+                <option value="">--Select</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="Germany">Germany</option>
+                <option value="Russia">Russia</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Upload Picture</label></td>
+            <td><input type="file" /></td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <tr>
+            <td><label for="course">Select Course </label></td>
+            <td>
+              <select name="course" id="course" required>
+                <option value="">--Select--</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="Python Full Stack">Python Full Stack</option>
+                <option value="Data Analytics">Data Analytics</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mode">Delivery Mode</label></td>
+            <td>
+              <input
+                name="mode"
+                id="mode"
+                value="Online"
+                type="radio"
+                required
+              />Online
+              <input
+                name="mode"
+                id="mode"
+                value="Offline"
+                type="radio"
+              />Offline
+            </td>
+          </tr>
+          <tr>
+            <td><label for="msg">Comments</label></td>
+            <td>
+              <textarea
+                name="msg"
+                id="msg"
+                rows="3"
+                cols="30"
+                placeholder="Enter a message"
+              ></textarea>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+      <br />
+
+      <button type="submit">Submit Registration Form</button>
+
+      <button type="reset">Clear Form</button>
+    </form>
+  </body>
+</html>

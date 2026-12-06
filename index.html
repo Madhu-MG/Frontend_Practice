@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Practice Project — Madhu MG</title>
+    <meta
+      name="description"
+      content="A day-by-day HTML5 and CSS3 frontend practice archive built through hands-on coding by Madhu MG."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-name">Madhu MG</span>
+          <span class="brand-divider" aria-hidden="true">/</span>
+          <span class="brand-sub">Frontend Practice</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#overview">Overview</a>
+          <a href="#projects">Projects</a>
+          <a
+            href="https://github.com/Madhu-MG"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/madhumg/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="overview">
+        <div class="container hero-inner">
+          <p class="eyebrow">Frontend Practice Project · HTML5 &amp; CSS3</p>
+          <h1 class="hero-title">
+            Building web fundamentals, one concept at a time.
+          </h1>
+          <p class="hero-description">
+            This repository documents my day-by-day frontend practice journey
+            across core HTML5 structure and CSS3 layout techniques. Every single
+            webpage below was built through
+            <mark class="highlight">hands-on coding</mark>—written from scratch
+            without templates to master media elements, lists, tables, forms,
+            and Flexbox layouts.
+          </p>
+
+          <dl class="stats-bar" aria-label="Project summary">
+            <div class="stat-item">
+              <dt>Practice Days</dt>
+              <dd>05</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Webpages Built</dt>
+              <dd>06</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Approach</dt>
+              <dd><mark class="highlight">Hands-on coding</mark></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Practice Pages</h2>
+              <p class="section-subtitle">
+                Select any day to filter, or click a card to open the webpage in
+                a new tab.
+              </p>
+            </div>
+            <p class="results-count" id="results-count" aria-live="polite">
+              Showing all 6 pages
+            </p>
+          </div>
+
+          <div
+            class="filter-bar"
+            role="group"
+            aria-label="Filter projects by day"
+          >
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All Days
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="day01"
+              aria-pressed="false"
+            >
+              Day 01
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="day02"
+              aria-pressed="false"
+            >
+              Day 02
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="day03"
+              aria-pressed="false"
+            >
+              Day 03
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="day04"
+              aria-pressed="false"
+            >
+              Day 04
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="day05"
+              aria-pressed="false"
+            >
+              Day 05
+            </button>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <a
+              class="project-card"
+              href="./Day01/movie.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-day="day01"
+            >
+              <div class="card-top">
+                <span class="day-badge">Day 01</span>
+                <span class="concept-label">Media &amp; Semantic Tags</span>
+              </div>
+              <h3 class="card-title">Movie Trailers &amp; Media Blog</h3>
+              <p class="card-description">
+                A movie showcase page featuring embedded trailers, audio tracks,
+                posters, and film summaries built with <code>&lt;video&gt;</code>,
+                <code>&lt;audio&gt;</code>, <code>&lt;img&gt;</code>,
+                <code>&lt;abbr&gt;</code>, and <code>&lt;mark&gt;</code>.
+              </p>
+              <div class="card-footer">
+                <span class="file-path">Day01/movie.html</span>
+                <span class="open-link">Open page <span aria-hidden="true">&#8599;</span></span>
+              </div>
+            </a>
+
+            <a
+              class="project-card"
+              href="./Day02/list.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-day="day02"
+            >
+              <div class="card-top">
+                <span class="day-badge">Day 02</span>
+                <span class="concept-label">HTML Lists</span>
+              </div>
+              <h3 class="card-title">HTML Lists &amp; Definitions</h3>
+              <p class="card-description">
+                Structured content demonstrating ordered lists (numeric,
+                alphabetical, Roman), unordered lists with custom markers, and
+                definition lists using <code>&lt;dl&gt;</code>,
+                <code>&lt;dt&gt;</code>, and <code>&lt;dd&gt;</code>.
+              </p>
+              <div class="card-footer">
+                <span class="file-path">Day02/list.html</span>
+                <span class="open-link">Open page <span aria-hidden="true">&#8599;</span></span>
+              </div>
+            </a>
+
+            <a
+              class="project-card"
+              href="./Day02/portfolio.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-day="day02"
+            >
+              <div class="card-top">
+                <span class="day-badge">Day 02</span>
+                <span class="concept-label">Internal CSS &amp; Navigation</span>
+              </div>
+              <h3 class="card-title">Personal Developer Portfolio</h3>
+              <p class="card-description">
+                A single-page developer portfolio styled with internal CSS,
+                featuring a pill-shaped Flexbox navigation bar, smooth anchor
+                scrolling, nested skill lists, project summaries, and resume
+                download.
+              </p>
+              <div class="card-footer">
+                <span class="file-path">Day02/portfolio.html</span>
+                <span class="open-link">Open page <span aria-hidden="true">&#8599;</span></span>
+              </div>
+            </a>
+
+            <a
+              class="project-card"
+              href="./Day03/tables.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-day="day03"
+            >
+              <div class="card-top">
+                <span class="day-badge">Day 03</span>
+                <span class="concept-label">HTML Tables</span>
+              </div>
+              <h3 class="card-title">HTML Tables &amp; Class Timetable</h3>
+              <p class="card-description">
+                Data tables and a full-stack class schedule practicing semantic
+                table sections (<code>&lt;thead&gt;</code>,
+                <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>,
+                <code>&lt;caption&gt;</code>) and cell spanning via
+                <code>colspan</code> and <code>rowspan</code>.
+              </p>
+              <div class="card-footer">
+                <span class="file-path">Day03/tables.html</span>
+                <span class="open-link">Open page <span aria-hidden="true">&#8599;</span></span>
+              </div>
+            </a>
+
+            <a
+              class="project-card"
+              href="./Day04/course_reg_form.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-day="day04"
+            >
+              <div class="card-top">
+                <span class="day-badge">Day 04</span>
+                <span class="concept-label">HTML Forms &amp; Inputs</span>
+              </div>
+              <h3 class="card-title">Login &amp; Course Registration Forms</h3>
+              <p class="card-description">
+                Multi-section login and course enrollment forms built with
+                <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>,
+                input validation, radio groups, dropdown selects, file upload,
+                and textareas.
+              </p>
+              <div class="card-footer">
+                <span class="file-path">Day04/course_reg_form.html</span>
+                <span class="open-link">Open page <span aria-hidden="true">&#8599;</span></span>
+              </div>
+            </a>
+
+            <a
+              class="project-card"
+              href="./Day05/flexbox.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-day="day05"
+            >
+              <div class="card-top">
+                <span class="day-badge">Day 05</span>
+                <span class="concept-label">External CSS &amp; Flexbox</span>
+              </div>
+              <h3 class="card-title">Flexbox Dashboard Layout</h3>
+              <p class="card-description">
+                A responsive application shell using external CSS
+                (<code>style.css</code>), combining a horizontal Flexbox top
+                navbar, a fixed-width sidebar, and a fluid main content panel.
+              </p>
+              <div class="card-footer">
+                <span class="file-path">Day05/flexbox.html</span>
+                <span class="open-link">Open page <span aria-hidden="true">&#8599;</span></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">
+          Built with <mark class="highlight">hands-on coding</mark> by Madhu MG
+          · Frontend Practice Archive
+        </p>
+        <a class="back-to-top" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

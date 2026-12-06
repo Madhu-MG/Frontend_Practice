@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <style>
+      body {
+        background-color: blanchedalmond;
+        color: black;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+
+      :root {
+        scroll-behavior: smooth;
+      }
+
+      /* Outer Navigation Container */
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1150px;
+        margin: 20px auto;
+        padding: 10px 14px 10px 28px;
+        background-color: #f3e2c7;
+        /* Soft warm sand to blend with blanchedalmond */
+        border: 1px solid rgba(44, 36, 30, 0.15);
+        border-radius: 999px;
+        box-shadow: 0 8px 24px rgba(44, 36, 30, 0.08);
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      /* Heading / Brand Title inside the outer bar */
+      .logo {
+        margin: 0;
+        font-size: 1.15rem;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        color: #2c241e;
+        /* Deep warm espresso matching the inner pill */
+      }
+
+      /* Inner Navigation Pill */
+      .nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: 6px 10px;
+        gap: 6px;
+        background-color: #2c241e;
+        border-radius: 999px;
+        box-shadow: 0 4px 12px rgba(44, 36, 30, 0.15);
+      }
+
+      .listitem {
+        list-style: none;
+      }
+
+      .navbar {
+        display: inline-block;
+        text-decoration: none;
+        color: #fdf8f0;
+        font-size: 0.9rem;
+        font-weight: 500;
+        letter-spacing: 0.4px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        transition:
+          background-color 0.25s ease,
+          color 0.25s ease,
+          transform 0.2s ease;
+      }
+
+      .navbar:hover {
+        background-color: #d97736;
+        color: #ffffff;
+        transform: translateY(-1px);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <h1 class="logo">MADHU - FULL STACK DEVELOPER</h1>
+
+      <ul class="nav">
+        <li class="listitem"><a class="navbar" href="#About">About Me</a></li>
+        <li class="listitem"><a class="navbar" href="#Skills">Skills</a></li>
+        <li class="listitem">
+          <a class="navbar" href="#Projects">Projects</a>
+        </li>
+        <li class="listitem"><a class="navbar" href="#Contact">Contact</a></li>
+        <li class="listitem">
+          <a
+            class="navbar"
+            href="/Day01/assets/Madhu_Resume_compressed.pdf"
+            download="Madhu-Resume"
+            >Download Resume</a
+          >
+        </li>
+      </ul>
+    </header>
+
+    <h3>
+      Welcome to my Portfolio website! use the navigation above to explore:
+    </h3>
+    <hr />
+    <h2 id="About">About Me</h2>
+    <p>
+      I am Madhu MG, a passionate Computer Science and Information Technology
+      student at REVA University, Bengaluru. I have a strong interest in
+      software development, problem-solving, and building innovative technology
+      solutions. I have hands-on experience with Java, Python, HTML, CSS,
+      JavaScript, and MySQL, along with practical knowledge gained through
+      academic projects. I enjoy exploring new technologies, learning
+      continuously, and transforming ideas into practical applications. My goal
+      is to grow as a software developer and contribute to impactful real-world
+      projects.
+    </p>
+    <hr />
+
+    <h2 id="Skills">Skills</h2>
+
+    <h3>🛠️Technical Skills</h3>
+    <ul>
+      <li>Programming: Java, Python</li>
+      <li>Frontend: HTML, CSS, JavaScript</li>
+      <li>Database: MySQL</li>
+      <li>Tools: VS Code, Git, GitHub</li>
+    </ul>
+    <h3>🚀Learning Goals</h3>
+    <ol>
+      <li>
+        Advanced Frontend Development
+        <ul>
+          <li>React.JS</li>
+          <li>Next.JS</li>
+        </ul>
+      </li>
+      <li>
+        Backend Technologies
+        <ul>
+          <li>Node.JS</li>
+          <li>Express.JS</li>
+        </ul>
+      </li>
+      <li>
+        <abbr title="Artificial Intelligence">AI </abbr>Integration in Web Apps
+      </li>
+    </ol>
+    <h3>💡Soft Skills</h3>
+    <ol type="A">
+      <li>Communication</li>
+      <li>Problem-Solving</li>
+      <li>Team Collaboration</li>
+    </ol>
+    <hr />
+    <h2 id="Projects">🗂️Projects</h2>
+    <dl>
+      <dt>Project 1 – AI-Based Driver Fatigue Monitoring System</dt>
+      <dd>
+        <br />
+        Developed an AI-based Driver Fatigue Monitoring System that detects
+        signs of driver drowsiness in real time using computer vision and facial
+        landmark analysis. The system uses OpenCV and dlib to monitor facial
+        features through a live webcam feed and triggers audio-visual alerts
+        when signs of fatigue are detected. The project aims to improve road
+        safety by helping prevent accidents caused by driver sleepiness.
+        <br />
+        <br />
+        Technologies: Python, OpenCV, dlib.
+      </dd>
+      <br />
+      <dt>Project 2 – EduGame: AI-Based Learning Platform</dt>
+      <dd>
+        <br />
+        Developed EduGame, an interactive web-based learning platform designed
+        to make learning more engaging through quizzes and adaptive difficulty.
+        The platform uses rule-based logic to adjust question difficulty based
+        on users' performance in real time. It also includes a dynamic scoring
+        mechanism to encourage student participation and improve learning
+        outcomes. <br /><br />Technologies: HTML, CSS, JavaScript, Supabase.
+      </dd>
+    </dl>
+    <hr />
+    <h2 id="Contact">🖂 Contact</h2>
+    <p>Madhu- Full Stack developer</p>
+    <p>Bengaluru, Karnataka, 560064</p>
+    <a href="https://www.linkedin.com/in/madhumg/" target="_blank"
+      ><img
+        height="30"
+        src="https://cdn.iconscout.com/icon/free/png-512/free-linkedin-icon-svg-download-png-1570216.png?f=webp&w=512"
+        alt="Image not found"
+    /></a>
+    <a href="https://github.com/Madhu-MG" target="_blank"
+      ><img
+        height="32"
+        src="https://cdn.iconscout.com/icon/free/png-512/free-github-logo-icon-svg-download-png-8630395.png?f=webp&w=512"
+        alt="Image not found"
+    /></a>
+  </body>
+</html>
